@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+    <style>
+        /* CSS styling section */
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --card-bg: #ffffff;
+            --text-main: #333;
+            --text-secondary: #666;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Changed font */
+            background: var(--primary-gradient); /* Gradient background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .profile-card {
+            background: var(--card-bg);
+            width: 320px;
+            padding: 2rem;
+            border-radius: 20px; /* Rounded corners */
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); /* Added shadow */
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-placeholder {
+            width: 120px;
+            height: 120px;
+            background: #e0e0e0;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid #f0f0f0;
+            overflow: hidden;
+        }
+
+        .image-placeholder svg {
+            width: 60px;
+            height: 60px;
+            fill: #999;
+        }
+
+        h1 {
+            margin: 0.5rem 0;
+            font-size: 1.5rem;
+            color: var(--text-main);
+        }
+
+        .stream {
+            font-weight: 600;
+            color: #764ba2;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- <div> structure -->
+    <div class="profile-card">
+        <div class="image-placeholder">
+            <!-- Profile image placeholder -->
+            <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+        </div>
+        <h1>Lakshika Perera</h1> <!-- Name -->
+        <span class="stream">BSc (Hons) in Computer Science</span> <!-- Stream -->
+        <p class="bio">
+            Dedicated Computer Science student with a focus on software engineering, data structures, and developing efficient, scalable applications.
+        </p> <!-- Short bio -->
+    </div>
+
+</body>
+</html>
